@@ -1,4 +1,4 @@
-package com.CreateSofwareInc.midication.core.ui.theme
+package com.CreateSofwareInc.midication.core.theme
 
 import androidx.compose.material3.Typography
 import androidx.compose.ui.text.TextStyle

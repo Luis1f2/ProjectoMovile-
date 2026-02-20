@@ -1,4 +1,4 @@
-package com.CreateSofwareInc.midication.core.ui.theme
+package com.CreateSofwareInc.midication.core.theme
 
 import android.os.Build
 import androidx.compose.foundation.isSystemInDarkTheme

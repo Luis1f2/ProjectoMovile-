@@ -1,4 +1,4 @@
-package com.CreateSofwareInc.midication.core.ui.theme
+package com.CreateSofwareInc.midication.core.theme
 
 import androidx.compose.ui.graphics.Color
 
